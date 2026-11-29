@@ -61,3 +61,13 @@ To maintain a reliable and organized codebase:
 - Avoid modifying previous years' files unless correcting errors or improving documentation.
 
 Refer to the Embedded & Controls Repository's README for shared coding standards, APIs, and CAN communication conventions.
+
+## Hardware Reference
+
+### STM32 NUCLEO-F446RE Pinout
+
+<p align="center">
+  <img src="images/nucleo_f446re_pinout.png"
+       alt="STM32 NUCLEO-F446RE pinout"
+       width="900">
+</p>
